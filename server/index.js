@@ -19,6 +19,13 @@ const adminAppointmentsRouter = require('./routes/admin/appointments');
 
 const app = express();
 
+// Behind the Caddy reverse proxy in production, Node only ever sees plain
+// HTTP from localhost — trust proxy so req.secure reflects the original
+// HTTPS request (required for the secure cookie below to actually get set).
+if (process.env.NODE_ENV === 'production') {
+  app.set('trust proxy', 1);
+}
+
 app.use(express.json());
 app.use(
   session({
@@ -29,6 +36,7 @@ app.use(
     cookie: {
       httpOnly: true,
       sameSite: 'lax',
+      secure: process.env.NODE_ENV === 'production',
       maxAge: 1000 * 60 * 60 * 24 * 7, // 1 week
     },
   })
