@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Grower Registration</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="/">Dock Scheduling</a>
+    <nav><a href="/grower/login.html">Log In</a></nav>
+  </header>
+  <main>
+    <h1>Grower Registration</h1>
+    <div class="card">
+      <form id="register-form">
+        <label>Email <input type="email" name="email" required /></label>
+        <label>Password <input type="password" name="password" required minlength="8" /></label>
+        <label>Full Name <input type="text" name="full_name" /></label>
+        <label>Company / Farm Name <input type="text" name="company_name" /></label>
+        <button type="submit">Register</button>
+      </form>
+      <p id="message"></p>
+    </div>
+  </main>
+  <script src="/js/api.js"></script>
+  <script src="/grower/js/register.js"></script>
+</body>
+</html>

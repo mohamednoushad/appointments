@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Today's Dock Board</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="/">Dock Scheduling</a>
+    <nav><a href="/">Home</a></nav>
+  </header>
+  <main>
+    <h1>Today's Dock Board</h1>
+    <label>
+      Date
+      <input type="date" id="date-input" />
+    </label>
+    <p class="muted">Refreshes automatically every 30 seconds.</p>
+    <div class="board-layout">
+      <div class="calendar-wrap">
+        <div id="board-grid" class="calendar-grid"></div>
+      </div>
+      <aside class="card board-agenda">
+        <h2>Bookings</h2>
+        <div id="agenda-list"></div>
+      </aside>
+    </div>
+  </main>
+  <script src="/js/api.js"></script>
+  <script src="/js/board.js"></script>
+</body>
+</html>

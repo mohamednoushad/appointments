@@ -1,0 +1,25 @@
+{
+  "name": "appointments",
+  "version": "1.0.0",
+  "description": "Generic resource-booking / appointment engine (warehouse dock scheduling v1)",
+  "main": "server/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "predev": "docker compose up -d",
+    "dev": "nodemon server/index.js",
+    "prestart": "docker compose up -d",
+    "start": "node server/index.js",
+    "create-admin": "node server/scripts/createAdmin.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "connect-pg-simple": "^10.0.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "pg": "^8.22.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}

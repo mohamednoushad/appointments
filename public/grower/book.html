@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book a Dock Slot</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="/">Dock Scheduling</a>
+    <nav>
+      <a href="/grower/my-bookings.html">My Bookings</a>
+      <a href="#" id="logout-link">Log Out</a>
+    </nav>
+  </header>
+  <main class="calendar-page">
+    <h1>Book a Dock Slot</h1>
+    <div class="card">
+      <div class="week-nav">
+        <button type="button" class="secondary" id="prev-week">&lsaquo; Prev week</button>
+        <button type="button" class="secondary" id="this-week">This week</button>
+        <button type="button" class="secondary" id="next-week">Next week &rsaquo;</button>
+        <span id="week-label" class="week-label"></span>
+      </div>
+      <div class="day-strip" id="day-strip"></div>
+      <div class="calendar-wrap">
+        <div id="calendar-grid" class="calendar-grid"></div>
+      </div>
+      <p id="message"></p>
+    </div>
+  </main>
+  <script src="/js/api.js"></script>
+  <script src="/grower/js/book.js"></script>
+</body>
+</html>

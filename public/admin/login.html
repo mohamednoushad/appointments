@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin Login</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="/">Dock Scheduling</a>
+  </header>
+  <main>
+    <h1>Admin Login</h1>
+    <div class="card">
+      <form id="login-form">
+        <label>Email <input type="email" name="email" required /></label>
+        <label>Password <input type="password" name="password" required /></label>
+        <button type="submit">Log In</button>
+      </form>
+      <p id="message"></p>
+      <p class="muted">Admin accounts are created via <code>npm run create-admin</code>, not this page.</p>
+    </div>
+  </main>
+  <script src="/js/api.js"></script>
+  <script src="/admin/js/login.js"></script>
+</body>
+</html>

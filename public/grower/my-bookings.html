@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Bookings</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="/">Dock Scheduling</a>
+    <nav>
+      <a href="/grower/book.html">Book a Slot</a>
+      <a href="#" id="logout-link">Log Out</a>
+    </nav>
+  </header>
+  <main>
+    <h1>My Bookings</h1>
+    <div class="card">
+      <table id="bookings-table" class="responsive-table">
+        <thead>
+          <tr><th>Dock</th><th>Start</th><th>End</th><th>Status</th><th></th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <p id="message"></p>
+    </div>
+  </main>
+  <script src="/js/api.js"></script>
+  <script src="/grower/js/my-bookings.js"></script>
+</body>
+</html>
